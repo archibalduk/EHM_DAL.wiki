@@ -15,18 +15,3 @@ sav.read("C:\\Users\\archibalduk\\Documents\\Sports Interactive\\EHM\\games\\Tes
 EHM DAL's database table classes inherit from [QAbstractTableModel](https://doc.qt.io/qt-6/qabstracttablemodel.html) and is therefore compatible [Qt's model/view architecture](https://doc.qt.io/qt-6/model-view-programming.html). This means that database tables can be easily assigned to Qt's view widgets such as [QTableView](https://doc.qt.io/qt-6/qtableview.html).
 
 Data can be accessed using [QModelIndex](https://doc.qt.io/qt-6/qmodelindex.html) or EHM DAL's Pointer class.
-
-## Features
-1. Read-only access to the EHM database and saved games;
-2. Access binary data for each saved game table for parsing by the user's own code;
-3. Various search functions for searching and filtering data; and
-4. Export custom spreadsheets to csv or xlsx format.
-
-## Limitations
-1. No editing is currently possible (limited editing is planned for a future release);
-2. No access to playable league-related structures; and
-3. Few details of EHM saved game tables are known and will therefore require the user to figure out the structure and implement their own code.
-
-## System Requirements
-* [Qt6](https://www.qt.io/download-open-source)
-* [Microsoft Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) or [Microsoft Visual Studio Build Tools 2022](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)
