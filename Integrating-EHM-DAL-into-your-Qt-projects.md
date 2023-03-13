@@ -20,7 +20,7 @@ DISTFILES += \
 
 ***Note:*** you may need to clean your project via the *Build* menu in Qt Creator after updating your *.pro* file.
 
-# Checking that integration was successful
+## Checking that integration was successful
 Add the following to your project's code in order to check whether integration was successful:
 
 ```
