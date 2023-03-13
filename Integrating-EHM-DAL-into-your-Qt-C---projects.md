@@ -1,4 +1,3 @@
-# Integrating EHM DAL into your Qt/C++ project
 Integrating EHM DAL into your project simply involves copying a few files into your project folder and adding six lines of text to your project's *.pro* file:
 
 ## Step 1: Copying the files to your project
