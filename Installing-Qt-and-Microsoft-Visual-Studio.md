@@ -1,6 +1,6 @@
 EHM DAL was built with Qt 6.4.2 and Microsoft Visual C++ 2022. You will need to install the following in order to build your own Qt/C++ applications using EHM DAL:
 
-* [Qt 6.4.2](https://www.qt.io/download-open-source) (or higher) (msvc 2019 build or higher)
+* [Qt 6](https://www.qt.io/download-open-source) (see [System Requirements](https://github.com/archibalduk/EHM_DAL?tab=readme-ov-file#system-requirements) for the precise version of Qt 6 required) (msvc 2019 build or higher)
 * Either [Microsoft Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) or [Microsoft Visual Studio Build Tools 2022](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)
 
 Whether you choose Microsoft Visual Studio 2022 or Microsoft Visual Studio Build Tools 2022 depends on whether you have any intention of using the Visual Studio IDE for separate projects. If not, install the Build Tools instead of Visual Studio as it will take up less hard drive space.
@@ -11,7 +11,7 @@ It is marginally easier to install Visual Studio/Build Tools before installing Q
 The open-source community edition of Qt and Qt Creator is available for free [here](https://www.qt.io/download-open-source). You will likely need to register for a free account in order to log-in to the installer. The installer will display a list of components which may be selected for installation. The following components should be selected:
 
 - Qt
-	- Qt 6.4.2 (or such higher version as is available at the time)
+	- Qt 6.x.x (see [System Requirements](https://github.com/archibalduk/EHM_DAL?tab=readme-ov-file#system-requirements) for the precise version of Qt 6 required) 
 		- MSVC 2019 64-bit (not MSVC 2019 64-bit ARM64)
 		- Qt Debug Information Files
 	- Developer and Designer Tools
@@ -29,7 +29,7 @@ The community edition of Microsoft Visual Studio 2022 is available for free [her
 - Included
 	- C++ core desktop features
 - Optional
-	- MSVC v***xxx*** - VS 20022 C++ x64/x86 build tools
+	- MSVC v***xxx*** - VS 2022 C++ x64/x86 build tools
 	- C++ ATL for latest v***xxx*** build tools (x86 & x64)
 	- Just-In-Time debugger
 	- C++ profiling tools
@@ -53,7 +53,7 @@ Microsoft Visual Studio Build Tools 2022 is available for free [here](https://vi
 	- C++ 2022 Redistributable Update
 	- C++ core desktop features
 - Optional
-	- MSVC vxxx - VS 20022 C++ x64/x86 build tools
+	- MSVC vxxx - VS 2022 C++ x64/x86 build tools
 	- Windows 10 SDK or Windows 11 SDK (xx.x.xxxxx.x)
 	- C++ CMake tools for Windows
 	- Testing tools core features - Build Tools
