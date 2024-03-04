@@ -24,29 +24,29 @@ DISTFILES += \
 Add the following to your project's code in order to check whether integration was successful:
 
 ```
-#include "ehm_dal/include/ehm_db/database.h"
-#include "ehm_dal/include/ehm_db/table/table.h"
-#include "ehm_dal/include/ehm_db/table/table_index.h"
+#include "ehm_dal/include/database/database.h"
+#include "ehm_dal/include/tables/abstract_table.h"
+#include "ehm_dal/include/tables/table_index.h"
 ```
 
 And add the following to a function in your project (adjust the path in the example below to a *database.db* file of your choosing):
 
 ```
-auto db{ehm_db::Database()};
+auto db{ehm_dal::Database()};
 const auto result{db.read("C:\\Program Files (x86)\\Steam\\steamapps\\common\\Eastside Hockey Manager\\data\\database\\database.db")};
 
 if(!result))
    return;
 
 // Access the Nations table
-auto nations_table = db.table(ehm_db::TableIndex::NATIONS);
+auto nations_table = db.table(ehm_dal::tables::TableIndex::NATIONS);
 
 // Get an index to the Id column of the 37th entry/row in the Nations table
 // Note: 0 = 1st entry, 1 = 2nd entry, etc (i.e. 36 = 37th entry)
-auto id_index{nations_table->index(36, ehm_db::ColumnData::Id)};
+auto id_index{nations_table->index(36, ehm_dal::column_data::ColumnData::Id)};
 
 // Get an index to the Text/Name column of the 37th entry/row in the Nations table
-auto name_index{nations_table->index(36, ehm_db::ColumnData::Text)};
+auto name_index{nations_table->index(36, ehm_dal::column_data::ColumnData::Text)};
 
 // Print (i) the table name, table id and row count and (ii) the selected Id and Text items to the console
 // qInfo() is the function for printing to the console
