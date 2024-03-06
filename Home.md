@@ -4,11 +4,11 @@ EHM DAL is an unofficial data abstraction layer for Eastside Hockey Manger 1 dat
 
 ```
 // The following code will open and process a database
-auto db{ehm_db::Database()};
+auto db{ehm_dal::Database()};
 db.read("C:\\Program Files (x86)\\Steam\\steamapps\\common\\Eastside Hockey Manager\\data\\database\\database.db");
 
 // The following code will open and process a saved game
-auto sav{ehm_sav::SavedGame()};
+auto sav{ehm_dal::SavedGame()};
 sav.read("C:\\Users\\archibalduk\\Documents\\Sports Interactive\\EHM\\games\\Test.sav");
 ```
 
