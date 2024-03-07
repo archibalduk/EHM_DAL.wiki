@@ -32,6 +32,10 @@ Add the following to your project's code in order to check whether integration w
 And add the following to a function in your project (adjust the path in the example below to a *database.db* file of your choosing):
 
 ```
+// NOTE: As a stylistic point, I generally use {} braces to initialise new variables rather than the more traditional = equals.
+// E.g. auto db{ehm_dal::Database()}; rather than: auto db = ehm_dal::Database();
+// This is largely personal preference albeit braces are considered better practice as a general rule. See https://stackoverflow.com/a/18222927/13513044
+ 
 auto db{ehm_dal::Database()};
 const auto result{db.read("C:\\Program Files (x86)\\Steam\\steamapps\\common\\Eastside Hockey Manager\\data\\database\\database.db")};
 
@@ -39,7 +43,7 @@ if(!result))
    return;
 
 // Access the Nations table
-auto nations_table = db.table(ehm_dal::tables::TableIndex::NATIONS);
+auto nations_table{db.table(ehm_dal::tables::TableIndex::NATIONS);}
 
 // Get an index to the Id column of the 37th entry/row in the Nations table
 // Note: 0 = 1st entry, 1 = 2nd entry, etc (i.e. 36 = 37th entry)
