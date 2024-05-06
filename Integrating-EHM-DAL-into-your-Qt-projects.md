@@ -1,7 +1,15 @@
 Integrating EHM DAL into your project simply involves copying a few files into your project folder and adding six lines of text to your project's *.pro* file:
 
 ## Step 1: Copying the files to your project
-Download the [latest release of EHM_DAL](https://github.com/archibalduk/EHM_DAL/releases) and extract the *ehm_dal* folder from the downloaded *.zip* into your Qt project's folder.
+1. Create a new sub-folder called *lib* within the root of your project's folder; and then
+1. Download the [latest release of EHM_DAL](https://github.com/archibalduk/EHM_DAL/releases) and extract the contents of the downloaded *.zip* into your *lib* folder.
+
+You should now have two folders named *ehm_dal* and *qxlsx* located directly within your *lib* folder. So the folder paths will look like this:
+
+```
+[Your Project Folder]/lib/ehm_dal/
+[Your Project Folder]/lib/qxlsx/
+```
 
 ## Step 2: Updating your *.pro* file
 Open your project in Qt Creator and open the project's *.pro* file within Qt Creator. The *.pro* file is located in the root folder of your project.
@@ -9,13 +17,8 @@ Open your project in Qt Creator and open the project's *.pro* file within Qt Cre
 Add the following lines to the end of your *.pro* file:
 
 ```
-Debug:LIBS += -L"$$_PRO_FILE_PWD_/ehm_dal/lib" -lehm_dal_debug
-Release:LIBS += -L"$$_PRO_FILE_PWD_/ehm_dal/lib" -lehm_dal
-INCLUDEPATH += $$_PRO_FILE_PWD_/ehm_dal/include
-
-DISTFILES += \
-    ehm_dal/lib/ehm_dal.lib \
-    ehm_dal/lib/ehm_dal_debug.lib
+include($$PWD/lib/ehm_dal/ehm_dal.pri)
+include($$PWD/lib/qxlsx/qxlsx.pri)
 ```
 
 ***Note:*** you may need to clean your project via the *Build* menu in Qt Creator after updating your *.pro* file.
@@ -24,9 +27,9 @@ DISTFILES += \
 Add the following to your project's code in order to check whether integration was successful:
 
 ```
-#include "ehm_dal/include/database/database.h"
-#include "ehm_dal/include/tables/abstract_table.h"
-#include "ehm_dal/include/tables/table_index.h"
+#include "lib/ehm_dal/include/database/database.h"
+#include "lib/ehm_dal/include/tables/abstract_table.h"
+#include "lib/ehm_dal/include/tables/table_index.h"
 ```
 
 And add the following to a function in your project (adjust the path in the example below to a *database.db* file of your choosing):
