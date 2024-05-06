@@ -1,4 +1,4 @@
-EHM DAL was built with Qt 6.4.2 and Microsoft Visual C++ 2022. You will need to install the following in order to build your own Qt/C++ applications using EHM DAL:
+EHM DAL was built with Qt 6 and Microsoft Visual C++ 2022. You will need to install the following in order to build your own Qt/C++ applications using EHM DAL:
 
 * [Qt 6](https://www.qt.io/download-open-source) (see [System Requirements](https://github.com/archibalduk/EHM_DAL?tab=readme-ov-file#system-requirements) for the precise version of Qt 6 required) (msvc 2019 build or higher)
 * Either [Microsoft Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) or [Microsoft Visual Studio Build Tools 2022](https://visualstudio.microsoft.com/downloads/?q=build+tools#build-tools-for-visual-studio-2022)
@@ -21,7 +21,8 @@ The open-source community edition of Qt and Qt Creator is available for free [he
 		- CMake
 		- Ninja
 
-<a href="https://user-images.githubusercontent.com/26188572/224773183-350777c5-ebc5-4016-9429-7ecb095bc9cd.PNG"><img src="https://user-images.githubusercontent.com/26188572/224773183-350777c5-ebc5-4016-9429-7ecb095bc9cd.PNG" width="650"></a>
+<a href="https://user-images.githubusercontent.com/26188572/224773183-350777c5-ebc5-4016-9429-7ecb095bc9cd.PNG"><img src="https://user-images.githubusercontent.com/26188572/224773183-350777c5-ebc5-4016-9429-7ecb095bc9cd.PNG" width="650"></a><br/>
+*Example when installing Qt 6.4.2*
 
 ## Installing Microsoft Visual Studio 2022
 The community edition of Microsoft Visual Studio 2022 is available for free [here](https://visualstudio.microsoft.com/vs/community/). The installer will display a some general categories of components. Select *Desktop development with C++* and then select the following components from the *Included* and *Optional* sections of right-hand list:
