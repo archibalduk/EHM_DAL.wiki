@@ -15,3 +15,6 @@ sav.read("C:\\Users\\archibalduk\\Documents\\Sports Interactive\\EHM\\games\\Tes
 EHM DAL's database table classes inherit from [QAbstractTableModel](https://doc.qt.io/qt-6/qabstracttablemodel.html) and is therefore compatible [Qt's model/view architecture](https://doc.qt.io/qt-6/model-view-programming.html). This means that database tables can be easily assigned to Qt's view widgets such as [QTableView](https://doc.qt.io/qt-6/qtableview.html).
 
 Data can be accessed using [QModelIndex](https://doc.qt.io/qt-6/qmodelindex.html) or EHM DAL's Pointer class.
+
+## Class and function reference guide
+Visit the [EHM DAL documentation page](https://archibalduk.github.io/EHM_DAL/annotated.html) for details of the various classes and functions.
