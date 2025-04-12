@@ -46,7 +46,7 @@ if(!result))
    return;
 
 // Access the Nations table
-auto nations_table{db.table(ehm_dal::tables::TableIndex::NATIONS);}
+auto nations_table{db.table(ehm_dal::tables::TableIndex::NATIONS)};
 
 // Get an index to the Id column of the 37th entry/row in the Nations table
 // Note: 0 = 1st entry, 1 = 2nd entry, etc (i.e. 36 = 37th entry)
